@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Select,  Textarea and buttons</title>
+</head>
+<body>
+
+    <style>
+        .container {
+            border: 1px solid lightgreen;
+            padding: 20px 50px;
+            margin: 20px;
+        }
+
+        textarea {
+            width: 285px;
+            height: 60px;
+        }
+
+        button {
+            margin-top: 10px;
+            padding: 4px 8px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <form>
+
+            <label>Course:</label>
+
+            <select name="course">
+                <option>CSE</option>
+                <option>ECE</option>
+                <option>IT</option>
+                <option>ME</option>
+            </select>
+
+            <br><br>
+
+            <label>Feedback:</label>
+            <br>
+
+            <textarea placeholder="Write here..."></textarea>
+
+            <br>
+
+            <button type="submit">Submit</button>
+
+            <button type="reset">Reset</button>
+
+            <button type="button" onclick="alert('Button Clicked!')">
+                Click Me
+            </button>
+
+        </form>
+
+    </div>
+
+</body>
+</html>
