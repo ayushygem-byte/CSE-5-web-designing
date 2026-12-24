@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ABC College Admission</title>
+
+    <style>
+        body {
+            font-family: Arial;
+        }
+
+        .container {
+            border: 1px solid lightgreen;
+            padding: 10px;
+            margin: 20px;
+        }
+
+        header {
+            background-color: navy;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            width: 75%;
+            margin: auto;
+        }
+
+        main {
+            width: 65%;
+            margin: auto;
+        }
+
+        h2 {
+            text-align: center;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            border: 1px solid gray;
+            padding: 5px;
+        }
+
+        th {
+            background-color: lavender;
+        }
+
+        form {
+            border: 1px solid gray;
+            padding: 10px;
+        }
+
+        input, select {
+            margin-bottom: 10px;
+            width: 170px;
+        }
+
+        textarea {
+            width: 100%;
+            height: 45px;
+        }
+
+        footer {
+            background-color: navy;
+            color: white;
+            text-align: center;
+            padding: 7px;
+            width: 75%;
+            margin: 10px auto 0;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>ABES College Admission 2026</h1>
+    </header>
+
+    <main>
+
+        <h2>Courses and Fees</h2>
+
+        <table>
+            <caption>Available Courses</caption>
+
+            <tr>
+                <th>Course</th>
+                <th>Seats</th>
+                <th>Fees</th>
+            </tr>
+
+            <tr>
+                <td>B.Tech CSE</td>
+                <td>120</td>
+                <td>₹2,00,000</td>
+            </tr>
+
+            <tr>
+                <td>BCA</td>
+                <td>60</td>
+                <td>₹45,000</td>
+            </tr>
+        </table>
+
+        <br>
+
+        <form action="submit.php" method="post">
+
+            <fieldset>
+                <legend>Application Form</legend>
+
+                <label>Name:</label>
+                <br>
+                <input type="text" name="name" required>
+                <br>
+
+                <label>Email:</label>
+                <br>
+                <input type="email" name="email" required>
+                <br>
+
+                <label>Course:</label>
+                <br>
+
+                <select name="course">
+                    <option>B.Tech CSE</option>
+                    <option>BCA</option>
+                </select>
+                <br><br>
+
+                <label>Statement:</label>
+                <br>
+
+                <textarea name="statement"
+                required></textarea>
+
+                <br><br>
+
+                <button type="submit">Apply</button>
+
+            </fieldset>
+
+        </form>
+
+    </main>
+
+    <footer>
+        © 2026 ABES College
+    </footer>
+
+</div>
+
+</body>
+</html>
