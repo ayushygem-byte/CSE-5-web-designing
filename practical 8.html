@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>student profile card</title>
+    <style>
+        body{
+            margin: 0;
+            padding: 20px;
+            background-color: white;
+        }
+        .container{
+            display:flex;
+            flex-direction:row;
+            justify-content:center;
+            align-items:flex-start;
+            flex-wrap:wrap;
+            gap:20px;
+        }
+        .card {
+            width: 250px;
+            padding:20px;
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            align-items: center;
+            display: flex;
+            flex-direction: column;
+        }
+        .avatar {
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            background-color:blue;
+            color:white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+        .card h3 {
+            margin:5px 0;
+        }
+        .card p {
+            margin: 3px 0;
+            font-size: 13px;
+            color: gray;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <div class="avatar">Jk</div>
+            <h3>jeet kumar</h3>
+            <p>Jeet Kumar</p>
+            <p>B.Tech-cse</p>
+            <p>Roll No.:21CS1007</p>
+            <p>1st Year</p>
+        </div>
+        <div class="card">
+            <div class="avatar">AR</div>
+            <h3>Asha Rani</h3>
+            <p>B.Tech - IT</p>
+            <p>Roll No.:21IIT1012</p>
+            <p>1st Year</p>
+        </div>
+        <div class="card">
+            <div class="avatar">RK</div>
+            <h3>Rohit Kumar</h3>
+            <p>B.Tech - ESE</p>
+            <p>Roll No.:21EC1009</p>
+            <p>1st Year</p>
+        </div>
+    </div>
+    <footer>
+            <p>Ayush yadav</p>
+            <p>cse-5</p>
+            <p>2026B01010698</p>
+        </footer>
+    
+</body>
+</html>
