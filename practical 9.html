@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid</title>
+    <style>
+        .container {
+            display: grid;
+            grid-template-columns:repeat(4,minmax(0,1fr));
+            gap:1rem;
+            padding:1rem;
+        }
+        h2 {
+            text-align: center;
+        }
+        .card {
+            display:flex;
+            flex-direction:column;
+            border:2px solid black;
+            padding:10px;
+            margin:10px;
+            border-radius:1rem;
+        }
+        img{
+            height:160px;
+            object-fit:cover;
+            border-radius:10px;
+        }
+        @media (max-width:600px){
+            .container{
+            grid-template-columns:1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h2>Responsive Product Grid</h2>
+    <main class="container">
+        <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkv5LMQg3duKjBwkPoyqFVfg2nCwvUQcNz3N8SjhqUuw&s=10"alt="product">
+            <h2>Product 1</h2>
+            <p>Durable and stylish for daily usee</p>
+            <p>&#8377;400</p>
+        </div>
+        <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIP3ZZHLFinTjoyY4VfSLVo-6zGJTXVQHeUdQFhGHLwg&s=10"alt="product">
+            <h2>Product 2</h2>
+            <p>Durable and stylish for daily usee</p>
+            <p>&#8377;5000</p>
+        </div>
+        <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFYFlmggG2xMn5AY9mWqcoaf-efUvC-t-QVFf4fopHHg&s=10"alt="product">
+            <h2>Product 3</h2>
+            <p>Durable and stylish for daily usee</p>
+            <p>&#8377;799</p>
+        </div>
+        <div class="card">
+            <img src="c:\Users\ayush\Downloads\cosmetic-male-beauty-products-with-display.jpg"alt="product">
+            <h2>Product 4</h2>
+            <p>Durable and stylish for daily usee</p>
+            <p>&#8377;900</p>
+        </div>
+    </main>
+    <footer>
+        <p>Ayush Yadav</p>
+        <p>CSE-5</p>
+        <p>2026B01010698</p>
+    </footer>
+
+    
+</body>
+</html>
